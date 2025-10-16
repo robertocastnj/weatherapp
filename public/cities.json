@@ -1,0 +1,98 @@
+[
+  {
+    "name": "St. Louis",
+    "local_names": {
+      "yi": "סאנט לואיס",
+      "lt": "Sent Luisas",
+      "uk": "Сент-Луїс",
+      "ko": "세인트루이스",
+      "nv": "Béésh Názhah",
+      "oj": "Biiganaki-ziibiing",
+      "en": "St. Louis",
+      "fr": "Saint-Louis",
+      "es": "San Luis",
+      "ar": "سانت لويس",
+      "kn": "ಸೈಂಟ್ ಲೂಯಿಸ್",
+      "oc": "Saint-Louis",
+      "ru": "Сент-Луис",
+      "fa": "سنت لوئیس",
+      "he": "סנט לואיס"
+    },
+    "lat": 38.6280278,
+    "lon": -90.1910154,
+    "country": "US",
+    "state": "Missouri"
+  },
+  {
+    "name": "São Luís",
+    "local_names": {
+      "ko": "상루이스",
+      "tg": "Сан-Луис",
+      "es": "San Luis",
+      "uz": "San-Luis",
+      "fa": "سائو لوئیس",
+      "feature_name": "Sao Luis",
+      "uk": "Сан-Луїс",
+      "pl": "São Luís",
+      "bg": "Сао Луис",
+      "be": "Сан-Луіс",
+      "en": "São Luís",
+      "lv": "Sanluisa",
+      "gl": "San Luís",
+      "he": "סאו לואיס",
+      "eo": "San-Luiso",
+      "de": "São Luís",
+      "ar": "ساو لويز",
+      "sr": "Сао Луис",
+      "ka": "სან-ლუისი",
+      "kk": "Сан-Луис",
+      "mk": "Сао Луиш",
+      "hy": "Սան Լուիս",
+      "pt": "São Luís",
+      "sh": "Sao Luis",
+      "ascii": "Sao Luis",
+      "lt": "San Luisas",
+      "zh": "圣路易斯",
+      "mr": "साओ लुईस",
+      "ru": "Сан-Луис",
+      "ja": "サン・ルイス"
+    },
+    "lat": -2.5295265,
+    "lon": -44.2963942,
+    "country": "BR",
+    "state": "Maranhão"
+  },
+  {
+    "name": "San Luis",
+    "local_names": {
+      "en": "San Luis",
+      "he": "סן לואיס",
+      "ru": "Сан-Луис",
+      "uk": "Сан-Луїс",
+      "es": "Municipio de San Luis",
+      "el": "Σαν Λουίς"
+    },
+    "lat": -33.3020658,
+    "lon": -66.3369484,
+    "country": "AR",
+    "state": "San Luis"
+  },
+  {
+    "name": "Sant Lluís",
+    "local_names": {
+      "ca": "Sant Lluís",
+      "es": "San Luis"
+    },
+    "lat": 39.8491294,
+    "lon": 4.2579831,
+    "country": "ES",
+    "state": "Balearic Islands"
+  },
+  {
+    "name": "San Luis",
+    "lat": 6.0428128,
+    "lon": -74.9944061,
+    "country": "CO",
+    "state": "Antioquia"
+  }
+]
