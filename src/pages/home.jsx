@@ -47,8 +47,8 @@ export default function Home() {
   const dailyForecast = getFiveDayForecast(forecastData)
 
   return (
-    <div className="min-h-screen bg-[#0B0C1E] text-white">
-      <main className="flex flex-col sm:flex-row min-h-screen">
+    <div className="min-h-screen bg-[#0B0C1E] text-white sm:overflow-hidden">
+      <main className="flex flex-col sm:flex-row sm:h-screen">
         {/* Left Sidebar */}
         <Sidebar
           temp={
@@ -63,7 +63,7 @@ export default function Home() {
         />
 
         {/* Right Content */}
-        <section className="p-8 md:w-[80%]">
+        <section className="p-8 sm:flex-1 sm:overflow-y-auto">
           <div className="w-full flex justify-end gap-4 mt-4 mb-8">
             <UnitSelector />
           </div>

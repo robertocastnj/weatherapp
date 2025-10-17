@@ -170,11 +170,11 @@ export default function Sidebar({ temp, description, icon, day, city }) {
           )}
 
           <div className="flex flex-col items-center mt-8">
-            <div className="w-full flex justify-center bg-[url('/Cloud-background.png')] bg-cover bg-center">
+            <div className="relative w-full flex justify-center bg-[url('/Cloud-background.png')] bg-cover bg-center after:content-[''] after:absolute after:inset-0 after:bg-[#1E213A]/80 after:z-0">
               <img
                 src={`/weather/${icon}.png`}
                 alt="Weather Icon"
-                className="h-32 object-cover"
+                className="relative z-10 h-32 object-cover"
               />
             </div>
 
